@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local installers / temp
+*.msi
+*.log
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Unused raw design archives (kept locally, excluded from deploy repo)
+Design/
+public/videos/
+public/images/logo/logo.png
+
+
+# Local Vercel link metadata
+.vercel/

@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "./animations.css";
+
+@theme {
+  --color-ivory-white: #ffffff;
+  --color-ivory-soft: #f8f7f3;
+  --color-ivory-warm: #f2eee6;
+  --color-gold: #c2a16a;
+  --color-gold-dark: #a6854e;
+  --color-ink: #171717;
+  --color-ink-muted: #777777;
+  --color-border-soft: #e8e5de;
+
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f7f3;
+  --bg-ivory: #f2eee6;
+  --accent-gold: #c2a16a;
+  --accent-gold-hover: #a6854e;
+  --text-primary: #171717;
+  --text-secondary: #777777;
+  --border-color: #e8e5de;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: auto; /* Controlled by Lenis */
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Custom hairline scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f7f3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d2c7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c2a16a;
+}
+
+/* Editorial button utility */
+.btn-luxury-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #171717;
+  color: #ffffff;
+  border: 1px solid #171717;
+  padding: 0.875rem 1.75rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.btn-luxury-primary:hover {
+  background-color: #c2a16a;
+  border-color: #c2a16a;
+  color: #ffffff;
+}
+
+.btn-luxury-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: #171717;
+  border: 1px solid #171717;
+  padding: 0.875rem 1.75rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.btn-luxury-secondary:hover {
+  background-color: #f2eee6;
+  border-color: #c2a16a;
+  color: #171717;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #c2a16a;
+}
+
+/* Range input styling */
+input[type="range"] {
+  accent-color: #c2a16a;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
